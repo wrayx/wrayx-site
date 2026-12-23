@@ -2,6 +2,9 @@
 	// The name must match the project name in the Cloudflare dashboard.
 	"name": "wrayx-site",
 	"compatibility_date": "2026-12-01",
+	// Only wrayx.uk is public. The domain is set in the dashboard; without these two lines a deploy turns workers.dev back on.
+	"workers_dev": false,
+	"preview_urls": false,
 	// A static site: no Worker script, only the files in public/.
 	"assets": {
 		"directory": "./public/",
