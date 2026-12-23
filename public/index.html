@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wray: small tools that use AI, and check what it says</title>
+<meta name="description" content="Projects by Wray. One scores paper targets from a photo, one reads your notes about books. In both, ordinary code checks what the model says.">
+<meta property="og:title" content="Wray">
+<meta property="og:description" content="Small tools that use AI, and check what it says.">
+<meta property="og:url" content="https://wrayx.uk/">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top wrap">
+  <a class="brand" href="/">Wray</a>
+  <nav aria-label="Site"><a href="#projects">Projects</a><a href="https://github.com/wrayx">GitHub</a></nav>
+</header>
+<main>
+<section class="wrap hero">
+  <h1>Small tools that use AI, and check what it says</h1>
+  <p class="lead">I'm Wray. I write Java for a living and build other things at weekends. In these projects a model makes the judgement that rules can't, and ordinary code checks the part that can be checked.</p>
+</section>
+
+<div id="projects">
+<article class="wrap project">
+  <div class="text">
+    <h2><a href="/open-bookshelf/">Open Bookshelf</a></h2>
+    <p>A shelf over your own folders of ebooks, on your own computer. Claude reads what you wrote about your books and puts words to how you read.</p>
+    <dl>
+      <div><dt>The model</dt><dd>Proposes a pattern and names the books behind it.</dd></div>
+      <div><dt>The code</dt><dd>Drops any quotation that isn't in your notes, word for word.</dd></div>
+      <div><dt>Still open</dt><dd>Whether a reading is right. That is for the reader to say.</dd></div>
+    </dl>
+    <p class="links"><a href="/open-bookshelf/">See the project</a><a href="https://github.com/wrayx/open-bookshelf">Source</a></p>
+  </div>
+  <a class="pic" href="/open-bookshelf/" tabindex="-1" aria-hidden="true"><picture><source srcset="/open-bookshelf/img/shelf-dark.jpg" media="(prefers-color-scheme: dark)"><img src="/open-bookshelf/img/shelf.jpg" alt=""></picture></a>
+</article>
+
+<article class="wrap project">
+  <div class="text">
+    <h2><a href="https://targets.wrayx.uk">Target/Score</a></h2>
+    <p>Photograph a paper target and get a decimal score for each shot. It began in 2022 as plain computer vision and is now on its third version.</p>
+    <dl>
+      <div><dt>The model</dt><dd>Looks at two photos and says roughly where the new hole is.</dd></div>
+      <div><dt>The code</dt><dd>Compares the pixels there, finds the centre and works out the score.</dd></div>
+      <div><dt>Still open</dt><dd>When the measurement fails, it falls back to the model's own estimate, which is less accurate.</dd></div>
+    </dl>
+    <p class="links"><a href="https://targets.wrayx.uk/demo">Follow one shot</a><a href="https://targets.wrayx.uk/about">The three versions</a></p>
+  </div>
+  <figure class="pic">
+    <svg viewBox="0 0 1500 1500" role="img" aria-label="A paper target with one hole, low and left of centre. A line runs from the centre of the target to the hole. Score 5.7.">
+      <image href="/img/target.jpg" width="1500" height="1500"/>
+      <g fill="none" stroke="#1f6f68" stroke-width="7"><path d="M750 750L692 993"/><circle cx="674.2" cy="1067.7" r="76"/></g>
+      <circle cx="750" cy="750" r="13" fill="#1f6f68"/>
+      <g transform="translate(790 1030)"><rect width="196" height="112" rx="14" fill="#1f6f68"/><text x="98" y="80" text-anchor="middle" fill="#fff" font-size="70" font-weight="600">5.7</text></g>
+    </svg>
+    <figcaption>A real shot from the demo: 326.6 pixels from the centre, which makes it a 5.7.</figcaption>
+  </figure>
+</article>
+</div>
+</main>
+<footer class="wrap foot"><span>Wray</span><a href="https://github.com/wrayx">github.com/wrayx</a></footer>
+</body>
+</html>
