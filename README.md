@@ -1,5 +1,5 @@
 # wrayx-site
-The home page for wrayx.uk and the static project pages under it. Plain HTML and CSS, no build step. One small script, `public/compare.js`, moves the line in the picture of target/score; without it the picture stands still.
+The home page for wrayx.uk and the static project pages under it. Plain HTML and CSS: no build step, no JavaScript.
 
 - `public/` is the whole site, served from the root of the domain.
 - `public/open-bookshelf/` is a copy. Edit it in the open-bookshelf repository, then run `./sync.sh` and commit.
