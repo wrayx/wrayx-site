@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Wray: small AI tools that double-check the model</title>
-<meta name="description" content="Projects by Wray. One scores paper targets from a photo, one reads your notes about books. In both, ordinary code double-checks the model.">
+<title>Wray: small tools for very specific problems</title>
+<meta name="description" content="Projects by Wray, a software engineer. One explores reading notes in three languages with a language model, one scores paper targets with a camera.">
 <meta property="og:title" content="Wray">
-<meta property="og:description" content="Small AI tools that double-check the model.">
+<meta property="og:description" content="Small tools for very specific problems.">
 <meta property="og:url" content="https://wrayx.uk/">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
@@ -22,20 +22,16 @@
 </div></header>
 <main>
 <section class="wrap hero">
-  <h1>Small AI tools that <em class="keep">double-check</em> the model</h1>
-  <p class="lead">I'm Wray, a software engineer. I write Java at work and build these at weekends. In each one, a model handles the judgement calls that fixed rules can't, and ordinary code checks its answers where it can.</p>
+  <h1>Small tools for <em class="keep">very specific</em> problems.</h1>
+  <p class="lead">I’m Wray, a software engineer. Lately I’ve been using AI for the bits of a problem that are easier to put into words than into code.</p>
 </section>
 
 <div class="wrap" id="projects">
 <article class="project books">
   <div class="text">
     <h2><a href="/open-bookshelf/">Open Bookshelf</a></h2>
-    <p>A bookshelf for the ebooks already on your computer. An LLM of your choice reads your notes and ratings, and describes patterns you may have felt but couldn't name.</p>
-    <dl>
-      <div><dt>The model</dt><dd>Proposes a pattern and names the books behind it.</dd></div>
-      <div><dt>The code</dt><dd>Removes any quotation that doesn't match your notes word for word.</dd></div>
-      <div><dt>Left to you</dt><dd>Whether the interpretation rings true.</dd></div>
-    </dl>
+    <p>I read in Chinese, English and Japanese. Do I fall for the same kind of writing in all three? Does it change with my mood?</p>
+    <p>I built a bookshelf that lets me explore questions like these with a language model, using my own reading notes and ratings. It works with yours, too.</p>
     <p class="links"><a class="btn main" href="/open-bookshelf/">See the project</a><a class="btn" href="https://github.com/wrayx/open-bookshelf">Source</a></p>
   </div>
   <a class="pic" href="/open-bookshelf/" tabindex="-1" aria-hidden="true"><picture><source srcset="/open-bookshelf/img/shelf-dark.jpg" media="(prefers-color-scheme: dark)"><img src="/open-bookshelf/img/shelf.jpg" alt=""></picture></a>
@@ -44,15 +40,11 @@
 <article class="project">
   <div class="text">
     <h2><a href="https://targets.wrayx.uk">Target/Score</a></h2>
-    <p>Photograph a paper target and get a decimal score for each shot. It began in 2022 as plain computer vision and is now on its third version.</p>
-    <dl>
-      <div><dt>The model</dt><dd>Looks at two photos and marks roughly where the new hole is.</dd></div>
-      <div><dt>The code</dt><dd>Compares the pixels there, finds the centre and works out the score.</dd></div>
-      <div><dt>Left to you</dt><dd>Whether the marked spot matches the hole you see.</dd></div>
-    </dl>
+    <p>Could a phone camera score a paper target?</p>
+    <p>Three versions later, I use a vision model to narrow down where to look and OpenCV to measure the shot. When I need speed or I’m offline, OpenCV does the whole job.</p>
     <p class="links"><a class="btn main" href="https://targets.wrayx.uk">See the project</a><a class="btn" href="https://targets.wrayx.uk/about">The three versions</a></p>
   </div>
-  <a class="pic" href="https://targets.wrayx.uk" tabindex="-1" aria-hidden="true"><img src="/img/target-score.jpg" alt=""></a>
+  <a class="pic" href="https://targets.wrayx.uk" tabindex="-1" aria-hidden="true"><picture><source srcset="/img/target-score-dark.jpg" media="(prefers-color-scheme: dark)"><img src="/img/target-score.jpg" alt=""></picture></a>
 </article>
 </div>
 </main>
