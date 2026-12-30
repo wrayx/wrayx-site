@@ -6,6 +6,13 @@ The home page for wrayx.uk and the static project pages under it. Plain HTML and
 - `public/404.html` is what an unknown address shows.
 - `public/fonts/` holds the fonts and their licences. Nothing is loaded from another site.
 
+## Project descriptions
+
+Distinguish a working demo from a public release. Check the recording and
+confirm the current status with Wray before removing a claim based on an old
+“in build” label or a missing feature in one repository. Target/Score's
+offline OpenCV mode worked in the demo while release plans were still open.
+
 ## Look
 The home page, the Open Bookshelf page and targets.wrayx.uk share one frame: paper ground, greys, title font, small labels, bar and footer. It comes from target/score. Each project keeps its own accent colour. The frame is written in `public/style.css` and in `site/style.css` of open-bookshelf; change both.
 
